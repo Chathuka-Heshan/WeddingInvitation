@@ -9,19 +9,19 @@ export function initGuestbook() {
       name: "Aunty Nirmala & Uncle Sunil",
       message: "Wishing dearest Dilsha & Chathuka a lifetime filled with boundless love, endless laughter, and divine blessings! Can't wait to celebrate with you.",
       badge: "🌸 White Rose",
-      date: "Nov 10, 2026"
+      date: "Jan 20, 2027"
     },
     {
       name: "Roshan & Dinithi",
       message: "May your love grow stronger with each passing day. Cheers to the most wonderful couple, Dilsha & Chathuka!",
       badge: "🥂 Champagne Toast",
-      date: "Nov 11, 2026"
+      date: "Jan 21, 2027"
     },
     {
       name: "The Wickramasinghe Family",
       message: "So thrilled and proud of both of you! Wishing you both a blissful married life ahead.",
       badge: "💖 Pure Love",
-      date: "Nov 12, 2026"
+      date: "Jan 22, 2027"
     }
   ];
 

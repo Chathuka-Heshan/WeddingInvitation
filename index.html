@@ -1,21 +1,30 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Dilsha & Chathuka — Wedding Invitation</title>
-  <meta name="description" content="Off-white and champagne-gold wedding invitation for Dilsha & Chathuka on Saturday, 14 November 2026 at Cinnamon Grand Colombo.">
+  <meta name="description"
+    content="Off-white and champagne-gold wedding invitation for Dilsha & Chathuka on Thursday, 28 January 2027 at King's Court - Cinnamon Lakeside Colombo.">
 
   <!-- Google Fonts: Cinzel Decorative, Cormorant Garamond, Montserrat, Mea Culpa, Alex Brush -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Alex+Brush&family=Cinzel+Decorative:wght@400;700&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,600&family=Mea+Culpa&family=Montserrat:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Alex+Brush&family=Cinzel+Decorative:wght@400;700&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,600&family=Mea+Culpa&family=Montserrat:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&display=swap"
+    rel="stylesheet">
 </head>
+
 <body class="bg-[#FAF8F5] text-[#463E36] relative antialiased selection:bg-[#EFE7DA] selection:text-[#5A4D41]">
 
   <!-- FIXED BACKDROP TEXTURE (RICH 3D EMBOSSED FLORAL SHADES) -->
-  <div aria-hidden="true" class="pointer-events-none fixed inset-0 hidden md:block z-0" style="background-image:linear-gradient(rgba(251, 249, 244, 0.12), rgba(251, 249, 244, 0.12)), url(/ivory-seal/backdrop-web.webp);background-size:cover;background-position:center"></div>
-  <div aria-hidden="true" class="pointer-events-none fixed inset-0 md:hidden z-0" style="background-image:linear-gradient(rgba(251, 249, 244, 0.05), rgba(251, 249, 244, 0.05)), url(/ivory-seal/backdrop-mobile.webp);background-size:cover;background-position:center"></div>
+  <div aria-hidden="true" class="pointer-events-none fixed inset-0 hidden md:block z-0"
+    style="background-image:linear-gradient(rgba(251, 249, 244, 0.12), rgba(251, 249, 244, 0.12)), url(/ivory-seal/backdrop-web.webp);background-size:cover;background-position:center">
+  </div>
+  <div aria-hidden="true" class="pointer-events-none fixed inset-0 md:hidden z-0"
+    style="background-image:linear-gradient(rgba(251, 249, 244, 0.05), rgba(251, 249, 244, 0.05)), url(/ivory-seal/backdrop-mobile.webp);background-size:cover;background-position:center">
+  </div>
 
   <!-- FLOATING IVORY PETALS LAYER -->
   <div aria-hidden="true" class="pointer-events-none fixed inset-0 overflow-hidden z-10">
@@ -45,29 +54,38 @@
   <!-- ============================================================== -->
   <!-- 1. ENVELOPE / WAX SEAL OPENING WITH REAL ANIMATION FILM         -->
   <!-- ============================================================== -->
-  <div id="invitation-curtain" class="fixed inset-0 z-[600] overflow-hidden" role="dialog" aria-label="Tap to open the invitation">
-    
+  <div id="invitation-curtain" class="fixed inset-0 z-[600] overflow-hidden" role="dialog"
+    aria-label="Tap to open the invitation">
+
     <!-- Backdrop wallpaper for desktop & tablets -->
-    <div aria-hidden="true" class="pointer-events-none absolute inset-0 hidden md:block" style="background-image:linear-gradient(rgba(243, 239, 232, 0.35), rgba(243, 239, 232, 0.35)), url(/ivory-seal/backdrop-web.webp);background-size:cover;background-position:center"></div>
+    <div aria-hidden="true" class="pointer-events-none absolute inset-0 hidden md:block"
+      style="background-image:linear-gradient(rgba(243, 239, 232, 0.35), rgba(243, 239, 232, 0.35)), url(/ivory-seal/backdrop-web.webp);background-size:cover;background-position:center">
+    </div>
 
     <!-- The Envelope Card (Right side on desktop, edge-to-edge on mobile) -->
     <div id="envelope-card" class="ivs-card cursor-pointer">
-      <video id="envelope-video" src="/ivory-seal/envelope-open-v2.mp4" poster="/ivory-seal/envelope-closed.webp" muted playsinline preload="auto" disablepictureinpicture disableremoteplayback class="absolute inset-0 h-full w-full object-cover select-none pointer-events-none" style="background:#F3EFE8"></video>
-      
+      <video id="envelope-video" src="/ivory-seal/envelope-open-v2.mp4" poster="/ivory-seal/envelope-closed.webp" muted
+        playsinline preload="auto" disablepictureinpicture disableremoteplayback
+        class="absolute inset-0 h-full w-full object-cover select-none pointer-events-none"
+        style="background:#F3EFE8"></video>
+
       <!-- Skip Button (Shown during playback) -->
-      <button id="envelope-skip-btn" type="button" class="hidden absolute top-4 right-4 z-30 px-3.5 py-1.5 rounded-full bg-black/45 text-white text-[11px] font-caps uppercase tracking-wider backdrop-blur-xs hover:bg-black/65 transition-colors cursor-pointer shadow-md">
+      <button id="envelope-skip-btn" type="button"
+        class="hidden absolute top-4 right-4 z-30 px-3.5 py-1.5 rounded-full bg-black/45 text-white text-[11px] font-caps uppercase tracking-wider backdrop-blur-xs hover:bg-black/65 transition-colors cursor-pointer shadow-md">
         Skip ✕
       </button>
     </div>
 
     <!-- The Invitation Copy Card (Left side on desktop, overlaid on mobile) -->
     <button id="envelope-copy-btn" type="button" aria-label="Open the invitation" class="ivs-copy group">
-      
+
       <!-- Mobile Top Veil Gradient -->
-      <span aria-hidden="true" class="ivs-veil pointer-events-none absolute inset-x-0 top-0 h-[40%]" style="background:linear-gradient(180deg, rgba(243, 239, 232, 0.94) 0%, rgba(243, 239, 232, 0.72) 55%, transparent 100%)"></span>
-      
+      <span aria-hidden="true" class="ivs-veil pointer-events-none absolute inset-x-0 top-0 h-[40%]"
+        style="background:linear-gradient(180deg, rgba(243, 239, 232, 0.94) 0%, rgba(243, 239, 232, 0.72) 55%, transparent 100%)"></span>
+
       <!-- Mobile Bottom Veil Gradient -->
-      <span aria-hidden="true" class="ivs-veil pointer-events-none absolute inset-x-0 bottom-0 h-[36%]" style="background:linear-gradient(0deg, rgba(243, 239, 232, 0.94) 0%, rgba(243, 239, 232, 0.68) 55%, transparent 100%)"></span>
+      <span aria-hidden="true" class="ivs-veil pointer-events-none absolute inset-x-0 bottom-0 h-[36%]"
+        style="background:linear-gradient(0deg, rgba(243, 239, 232, 0.94) 0%, rgba(243, 239, 232, 0.68) 55%, transparent 100%)"></span>
 
       <!-- Top Flap Typography -->
       <span class="relative z-[1] flex w-full max-w-md flex-col items-center gap-2 pointer-events-none">
@@ -75,20 +93,22 @@
           You are invited to the wedding of
         </span>
 
-        <span class="font-cinzel text-3xl sm:text-4xl text-[#5A4D41] uppercase tracking-[0.06em] leading-tight block drop-shadow-xs my-0.5">
+        <span
+          class="font-cinzel text-3xl sm:text-4xl text-[#5A4D41] uppercase tracking-[0.06em] leading-tight block drop-shadow-xs my-0.5">
           <span class="block">Dilsha</span>
           <span class="font-script text-[#A98A4A] lowercase text-3xl sm:text-4xl block my-0.5 leading-none">&amp;</span>
           <span class="block">Chathuka</span>
         </span>
 
         <span class="font-caps text-[0.72rem] uppercase tracking-[0.3em] text-[#463E36] font-medium drop-shadow-xs">
-          14 . 11 . 2026
+          28 . 01 . 2027
         </span>
       </span>
 
       <!-- Bottom Flap Guest Salutation & Tap Button -->
       <span class="relative z-[1] flex w-full max-w-md flex-col items-center gap-3">
-        <span id="guest-greeting-envelope" class="font-script text-2xl sm:text-3xl lg:text-4xl text-[#A98A4A] tracking-wide drop-shadow-xs leading-tight">
+        <span id="guest-greeting-envelope"
+          class="font-script text-2xl sm:text-3xl lg:text-4xl text-[#A98A4A] tracking-wide drop-shadow-xs leading-tight">
           Dear Mr &amp; Mrs Silva
         </span>
 
@@ -100,7 +120,8 @@
         </span>
 
         <!-- Hint Text -->
-        <span class="ivs-hint font-caps text-[0.7rem] uppercase tracking-[0.26em] text-[#837769] font-medium drop-shadow-xs">
+        <span
+          class="ivs-hint font-caps text-[0.7rem] uppercase tracking-[0.26em] text-[#837769] font-medium drop-shadow-xs">
           Tap to break the seal
         </span>
       </span>
@@ -114,14 +135,15 @@
   <!-- ============================================================== -->
   <header class="sticky top-0 z-30 w-full bg-[#FAF8F5]/85 backdrop-blur-md border-b border-[rgba(169,138,74,0.28)]">
     <div class="max-w-7xl mx-auto px-6 sm:px-10 lg:px-16 py-3.5 flex items-center justify-between">
-      
+
       <!-- Monogram Logo -->
       <a href="#hero" class="font-cinzel text-xl sm:text-2xl text-[#5A4D41] tracking-widest font-bold">
         D<span class="font-script text-[#A98A4A] text-2xl sm:text-3xl font-normal mx-0.5">&amp;</span>C
       </a>
 
       <!-- Desktop Navigation Menu -->
-      <nav class="hidden md:flex items-center gap-8 lg:gap-10 font-caps text-[0.74rem] uppercase tracking-[0.22em] text-[#837769]">
+      <nav
+        class="hidden md:flex items-center gap-8 lg:gap-10 font-caps text-[0.74rem] uppercase tracking-[0.22em] text-[#837769]">
         <a href="#hero" class="hover:text-[#5A4D41] transition-colors">Home</a>
         <a href="#story" class="hover:text-[#5A4D41] transition-colors">Our Story</a>
         <a href="#events" class="hover:text-[#5A4D41] transition-colors">Details</a>
@@ -131,7 +153,9 @@
       </nav>
 
       <!-- Ambient Audio Chime Button -->
-      <button id="music-toggle-btn" class="flex items-center gap-2 px-4 py-1.5 rounded-full border border-[rgba(169,138,74,0.35)] bg-white/80 text-[#5A4D41] hover:text-[#A98A4A] transition-all cursor-pointer font-caps text-[0.68rem] uppercase tracking-wider" aria-label="Toggle music">
+      <button id="music-toggle-btn"
+        class="flex items-center gap-2 px-4 py-1.5 rounded-full border border-[rgba(169,138,74,0.35)] bg-white/80 text-[#5A4D41] hover:text-[#A98A4A] transition-all cursor-pointer font-caps text-[0.68rem] uppercase tracking-wider"
+        aria-label="Toggle music">
         <i id="music-icon" data-lucide="music" class="w-3.5 h-3.5 text-[#A98A4A]"></i>
         <span class="hidden sm:inline">Music</span>
       </button>
@@ -147,12 +171,14 @@
     <!-- HERO SECTION (EXPANSIVE 2-COLUMN ON LAPTOP / DESKTOP, STACKED ON MOBILE) -->
     <section id="hero" class="pt-12 sm:pt-20 pb-20 reveal active">
       <div class="grid items-center gap-12 lg:grid-cols-[1.1fr_0.9fr] lg:gap-20">
-        
+
         <!-- Left Column: Formal Invitation Text -->
-        <div class="order-2 lg:order-1 flex flex-col items-center lg:items-start text-center lg:text-left space-y-5 rounded-[32px] px-5 py-8 sm:p-0 bg-[#FAF8F5]/85 sm:bg-transparent backdrop-blur-[2px] sm:backdrop-blur-none border border-[rgba(169,138,74,0.22)] sm:border-0 shadow-xs sm:shadow-none mx-auto w-[min(94%,520px)] lg:w-full">
-          
+        <div
+          class="order-2 lg:order-1 flex flex-col items-center lg:items-start text-center lg:text-left space-y-5 rounded-[32px] px-5 py-8 sm:p-0 bg-[#FAF8F5]/85 sm:bg-transparent backdrop-blur-[2px] sm:backdrop-blur-none border border-[rgba(169,138,74,0.22)] sm:border-0 shadow-xs sm:shadow-none mx-auto w-[min(94%,520px)] lg:w-full">
+
           <!-- Guest Personalized Salutation -->
-          <p id="guest-greeting-hero" class="font-script text-3xl sm:text-4xl lg:text-5xl text-[#A98A4A] leading-none mb-1">
+          <p id="guest-greeting-hero"
+            class="font-script text-3xl sm:text-4xl lg:text-5xl text-[#A98A4A] leading-none mb-1">
             Dear Mr &amp; Mrs Silva
           </p>
 
@@ -162,10 +188,11 @@
 
           <!-- Couple Names & Parents -->
           <div class="space-y-4 w-full">
-            
+
             <!-- Bride -->
             <div>
-              <h2 class="font-cinzel text-4xl sm:text-5xl lg:text-6xl text-[#5A4D41] uppercase tracking-[0.04em] leading-tight">
+              <h2
+                class="font-cinzel text-4xl sm:text-5xl lg:text-6xl text-[#5A4D41] uppercase tracking-[0.04em] leading-tight">
                 Dilsha
               </h2>
               <div class="mt-1 flex flex-col sm:flex-row sm:items-baseline sm:gap-2 justify-center lg:justify-start">
@@ -178,7 +205,8 @@
 
             <!-- Groom -->
             <div>
-              <h2 class="font-cinzel text-4xl sm:text-5xl lg:text-6xl text-[#5A4D41] uppercase tracking-[0.04em] leading-tight">
+              <h2
+                class="font-cinzel text-4xl sm:text-5xl lg:text-6xl text-[#5A4D41] uppercase tracking-[0.04em] leading-tight">
                 Chathuka
               </h2>
               <div class="mt-1 flex flex-col sm:flex-row sm:items-baseline sm:gap-2 justify-center lg:justify-start">
@@ -204,10 +232,10 @@
           <!-- Date & Location -->
           <div class="space-y-1.5">
             <p class="font-caps text-[1.02rem] uppercase tracking-[0.22em] text-[#5A4D41] font-semibold">
-              Saturday, 14 November 2026
+              Thursday, 28 January 2027
             </p>
             <p class="font-caps text-[0.85rem] uppercase tracking-[0.24em] text-[#837769]">
-              10:30 AM · Cinnamon Grand Colombo
+              10:30 AM · King's Court - Cinnamon Lakeside Colombo
             </p>
           </div>
 
@@ -215,9 +243,14 @@
 
         <!-- Right Column: Arched Couple Portrait Card with Double Hairline Gold Border -->
         <div class="order-1 lg:order-2 flex justify-center">
-          <div class="group relative w-[min(82%,360px)] sm:w-[380px] lg:w-[440px] aspect-[4/5] ivory-arch-card overflow-hidden p-3 shadow-xl">
-            <img src="/ivory-seal/sample/couple-hero.webp" alt="Dilsha & Chathuka" class="w-full h-full object-cover rounded-t-[260px] rounded-b-[16px] transition-transform duration-[1200ms] ease-out group-hover:scale-105" style="object-position:50% 30%">
-            <div aria-hidden="true" class="pointer-events-none absolute inset-3 rounded-t-[254px] rounded-b-[12px] border border-[rgba(169,138,74,0.45)]"></div>
+          <div
+            class="group relative w-[min(82%,360px)] sm:w-[380px] lg:w-[440px] aspect-[4/5] ivory-arch-card overflow-hidden p-3 shadow-xl">
+            <img src="/ivory-seal/sample/couple-hero.webp" alt="Dilsha & Chathuka"
+              class="w-full h-full object-cover rounded-t-[260px] rounded-b-[16px] transition-transform duration-[1200ms] ease-out group-hover:scale-105"
+              style="object-position:50% 30%">
+            <div aria-hidden="true"
+              class="pointer-events-none absolute inset-3 rounded-t-[254px] rounded-b-[12px] border border-[rgba(169,138,74,0.45)]">
+            </div>
           </div>
         </div>
 
@@ -227,19 +260,21 @@
     <!-- ============================================================== -->
     <!-- COUNTDOWN SECTION WITH EMBOSSED FLORAL DESIGN                   -->
     <!-- ============================================================== -->
-    <section id="countdown" class="my-14 relative overflow-hidden rounded-[32px] border border-[rgba(169,138,74,0.4)] bg-gradient-to-br from-[#FAF8F5] via-[#F4EFE6] to-[#EFE7DA] shadow-xs text-center px-6 sm:px-12 py-16 sm:py-24 max-w-5xl mx-auto reveal">
-      
+    <section id="countdown"
+      class="my-14 relative overflow-hidden rounded-[32px] border border-[rgba(169,138,74,0.4)] bg-gradient-to-br from-[#FAF8F5] via-[#F4EFE6] to-[#EFE7DA] shadow-xs text-center px-6 sm:px-12 py-16 sm:py-24 max-w-5xl mx-auto reveal">
+
       <!-- Authentic Ivory Seal Floral Bottom Graphic -->
-      <img src="/ivory-seal/countdown-floral.webp" alt="" aria-hidden="true" draggable="false" class="pointer-events-none absolute bottom-0 left-1/2 -translate-x-1/2 w-[min(125%,780px)] opacity-65">
+      <img src="/ivory-seal/countdown-floral.webp" alt="" aria-hidden="true" draggable="false"
+        class="pointer-events-none absolute bottom-0 left-1/2 -translate-x-1/2 w-[min(125%,780px)] opacity-65">
 
       <div class="relative z-10 max-w-xl mx-auto space-y-7">
-        
+
         <div class="space-y-1.5">
           <span class="font-caps text-[0.7rem] uppercase tracking-[0.3em] text-[#A98A4A] block font-semibold">
             Counting Down To Forever
           </span>
           <h3 class="font-serif-body italic text-3xl sm:text-4xl text-[#5A4D41]">
-            Until Saturday, 14 November 2026
+            Until Thursday, 28 January 2027
           </h3>
         </div>
 
@@ -265,7 +300,8 @@
 
         <!-- 1-Click Calendar Button -->
         <div class="pt-2">
-          <a href="#" target="_blank" rel="noopener noreferrer" class="calendar-add-btn inline-flex items-center gap-3 px-9 py-3.5 rounded-full bg-white text-[#5A4D41] border border-[rgba(169,138,74,0.5)] font-caps text-[0.74rem] uppercase tracking-[0.24em] font-semibold hover:bg-[#FAF8F5] transition-all shadow-xs">
+          <a href="#" target="_blank" rel="noopener noreferrer"
+            class="calendar-add-btn inline-flex items-center gap-3 px-9 py-3.5 rounded-full bg-white text-[#5A4D41] border border-[rgba(169,138,74,0.5)] font-caps text-[0.74rem] uppercase tracking-[0.24em] font-semibold hover:bg-[#FAF8F5] transition-all shadow-xs">
             <i data-lucide="calendar" class="w-4 h-4 text-[#A98A4A]"></i>
             <span>Save Our Date — Add to Calendar</span>
           </a>
@@ -280,23 +316,26 @@
     <section id="story" class="py-20 max-w-6xl mx-auto reveal">
       <div class="text-center mb-14">
         <span class="font-caps text-[0.7rem] uppercase tracking-[0.3em] text-[#A98A4A] block mb-1">Our Journey</span>
-        <h3 class="font-cinzel text-3xl sm:text-4xl lg:text-5xl text-[#5A4D41] uppercase tracking-[0.06em]">Our Story</h3>
+        <h3 class="font-cinzel text-3xl sm:text-4xl lg:text-5xl text-[#5A4D41] uppercase tracking-[0.06em]">Our Story
+        </h3>
         <p class="font-serif-body italic text-[1.15rem] text-[#837769] mt-1.5">
           A few of the moments that brought us here.
         </p>
       </div>
 
       <div class="grid items-center gap-12 md:grid-cols-2">
-        
+
         <!-- Story Photo -->
-        <div class="relative group rounded-3xl overflow-hidden border border-[rgba(169,138,74,0.35)] shadow-md aspect-[4/5] max-w-md mx-auto">
-          <img src="/ivory-seal/sample/story.webp" alt="Dilsha & Chathuka Story" class="w-full h-full object-cover transition-transform duration-[1200ms] ease-out group-hover:scale-105">
+        <div
+          class="relative group rounded-3xl overflow-hidden border border-[rgba(169,138,74,0.35)] shadow-md aspect-[4/5] max-w-md mx-auto">
+          <img src="/ivory-seal/sample/story.webp" alt="Dilsha & Chathuka Story"
+            class="w-full h-full object-cover transition-transform duration-[1200ms] ease-out group-hover:scale-105">
           <div class="pointer-events-none absolute inset-3.5 rounded-2xl border border-[rgba(169,138,74,0.35)]"></div>
         </div>
 
         <!-- 4 Story Timeline Cards -->
         <div class="space-y-4">
-          
+
           <div class="bg-white/90 p-6 sm:p-7 rounded-2xl border border-[rgba(169,138,74,0.25)] shadow-2xs">
             <div class="flex items-center justify-between mb-2">
               <h4 class="font-caps text-[0.76rem] uppercase tracking-[0.22em] text-[#A98A4A] font-bold">First Met</h4>
@@ -309,7 +348,8 @@
 
           <div class="bg-white/90 p-6 sm:p-7 rounded-2xl border border-[rgba(169,138,74,0.25)] shadow-2xs">
             <div class="flex items-center justify-between mb-2">
-              <h4 class="font-caps text-[0.76rem] uppercase tracking-[0.22em] text-[#A98A4A] font-bold">The Adventure</h4>
+              <h4 class="font-caps text-[0.76rem] uppercase tracking-[0.22em] text-[#A98A4A] font-bold">The Adventure
+              </h4>
               <span class="font-serif-body text-xs italic text-[#837769]">Chapter II</span>
             </div>
             <p class="font-serif-body text-[1.12rem] leading-relaxed text-[#463E36] italic">
@@ -319,7 +359,8 @@
 
           <div class="bg-white/90 p-6 sm:p-7 rounded-2xl border border-[rgba(169,138,74,0.25)] shadow-2xs">
             <div class="flex items-center justify-between mb-2">
-              <h4 class="font-caps text-[0.76rem] uppercase tracking-[0.22em] text-[#A98A4A] font-bold">The Proposal</h4>
+              <h4 class="font-caps text-[0.76rem] uppercase tracking-[0.22em] text-[#A98A4A] font-bold">The Proposal
+              </h4>
               <span class="font-serif-body text-xs italic text-[#837769]">Chapter III</span>
             </div>
             <p class="font-serif-body text-[1.12rem] leading-relaxed text-[#463E36] italic">
@@ -329,7 +370,8 @@
 
           <div class="bg-white/90 p-6 sm:p-7 rounded-2xl border border-[rgba(169,138,74,0.25)] shadow-2xs">
             <div class="flex items-center justify-between mb-2">
-              <h4 class="font-caps text-[0.76rem] uppercase tracking-[0.22em] text-[#A98A4A] font-bold">Forever Begins</h4>
+              <h4 class="font-caps text-[0.76rem] uppercase tracking-[0.22em] text-[#A98A4A] font-bold">Forever Begins
+              </h4>
               <span class="font-serif-body text-xs italic text-[#837769]">Chapter IV</span>
             </div>
             <p class="font-serif-body text-[1.12rem] leading-relaxed text-[#463E36] italic">
@@ -347,33 +389,42 @@
     <!-- ============================================================== -->
     <section id="events" class="py-20 max-w-5xl mx-auto reveal">
       <div class="text-center mb-14">
-        <span class="font-caps text-[0.7rem] uppercase tracking-[0.3em] text-[#A98A4A] block mb-1">Wedding Day Schedule</span>
-        <h3 class="font-cinzel text-3xl sm:text-4xl lg:text-5xl text-[#5A4D41] uppercase tracking-[0.06em]">The Celebration</h3>
+        <span class="font-caps text-[0.7rem] uppercase tracking-[0.3em] text-[#A98A4A] block mb-1">Wedding Day
+          Schedule</span>
+        <h3 class="font-cinzel text-3xl sm:text-4xl lg:text-5xl text-[#5A4D41] uppercase tracking-[0.06em]">The
+          Celebration</h3>
       </div>
 
       <div class="grid md:grid-cols-2 gap-8">
-        
+
         <!-- Poruwa Ceremony -->
-        <div class="bg-white/95 p-8 sm:p-10 rounded-3xl border border-[rgba(169,138,74,0.3)] shadow-xs text-center space-y-3.5">
-          <div class="w-14 h-14 rounded-full bg-[#FAF8F5] border border-[#A98A4A]/35 flex items-center justify-center text-[#A98A4A] mx-auto mb-2">
+        <div
+          class="bg-white/95 p-8 sm:p-10 rounded-3xl border border-[rgba(169,138,74,0.3)] shadow-xs text-center space-y-3.5">
+          <div
+            class="w-14 h-14 rounded-full bg-[#FAF8F5] border border-[#A98A4A]/35 flex items-center justify-center text-[#A98A4A] mx-auto mb-2">
             <i data-lucide="church" class="w-7 h-7"></i>
           </div>
-          <span class="font-caps text-[0.72rem] uppercase tracking-[0.26em] text-[#A98A4A] font-semibold block">10:30 AM</span>
-          <h4 class="font-cinzel text-2xl sm:text-3xl text-[#5A4D41] font-bold uppercase tracking-wider">Poruwa Ceremony</h4>
-          <p class="font-serif-body text-[1.1rem] text-[#837769] italic">Cinnamon Grand Colombo</p>
+          <span class="font-caps text-[0.72rem] uppercase tracking-[0.26em] text-[#A98A4A] font-semibold block">10:30
+            AM</span>
+          <h4 class="font-cinzel text-2xl sm:text-3xl text-[#5A4D41] font-bold uppercase tracking-wider">Poruwa Ceremony
+          </h4>
+          <p class="font-serif-body text-[1.1rem] text-[#837769] italic">King's Court - Cinnamon Lakeside Colombo</p>
           <p class="font-serif-body text-[1.08rem] text-[#463E36] pt-1 leading-relaxed">
-            The traditional Poruwa ceremony in the Lotus Ballroom
+            The traditional Poruwa ceremony at King's Court
           </p>
         </div>
 
         <!-- Reception -->
-        <div class="bg-white/95 p-8 sm:p-10 rounded-3xl border border-[rgba(169,138,74,0.3)] shadow-xs text-center space-y-3.5">
-          <div class="w-14 h-14 rounded-full bg-[#FAF8F5] border border-[#A98A4A]/35 flex items-center justify-center text-[#A98A4A] mx-auto mb-2">
+        <div
+          class="bg-white/95 p-8 sm:p-10 rounded-3xl border border-[rgba(169,138,74,0.3)] shadow-xs text-center space-y-3.5">
+          <div
+            class="w-14 h-14 rounded-full bg-[#FAF8F5] border border-[#A98A4A]/35 flex items-center justify-center text-[#A98A4A] mx-auto mb-2">
             <i data-lucide="wine" class="w-7 h-7"></i>
           </div>
-          <span class="font-caps text-[0.72rem] uppercase tracking-[0.26em] text-[#A98A4A] font-semibold block">12:30 PM</span>
+          <span class="font-caps text-[0.72rem] uppercase tracking-[0.26em] text-[#A98A4A] font-semibold block">12:30
+            PM</span>
           <h4 class="font-cinzel text-2xl sm:text-3xl text-[#5A4D41] font-bold uppercase tracking-wider">Reception</h4>
-          <p class="font-serif-body text-[1.1rem] text-[#837769] italic">Cinnamon Grand Colombo</p>
+          <p class="font-serif-body text-[1.1rem] text-[#837769] italic">King's Court - Cinnamon Lakeside Colombo</p>
           <p class="font-serif-body text-[1.08rem] text-[#463E36] pt-1 leading-relaxed">
             Lunch, heartfelt toasts, and celebratory dancing to follow
           </p>
@@ -384,7 +435,8 @@
 
     <!-- DRESS CODE & ATTIRE -->
     <section class="py-14 text-center reveal">
-      <div class="bg-white/85 p-8 sm:p-12 rounded-3xl border border-[rgba(169,138,74,0.28)] shadow-2xs max-w-4xl mx-auto">
+      <div
+        class="bg-white/85 p-8 sm:p-12 rounded-3xl border border-[rgba(169,138,74,0.28)] shadow-2xs max-w-4xl mx-auto">
         <span class="font-caps text-[0.7rem] uppercase tracking-[0.28em] text-[#A98A4A] block mb-1">What To Wear</span>
         <h4 class="font-cinzel text-2xl sm:text-3xl text-[#5A4D41] uppercase tracking-wider mb-2">
           Dress Code <span class="font-normal text-[#A98A4A]">✦</span> Formal Attire
@@ -417,15 +469,49 @@
 
     <!-- VENUE & LOCATION -->
     <section id="venue" class="py-14 text-center reveal">
-      <div class="bg-white/95 p-8 sm:p-12 rounded-3xl border border-[rgba(169,138,74,0.35)] shadow-xs max-w-4xl mx-auto space-y-4">
-        <span class="font-caps text-[0.7rem] uppercase tracking-[0.28em] text-[#A98A4A] block">The Venue</span>
-        <h4 class="font-cinzel text-3xl sm:text-4xl text-[#5A4D41] font-bold">Cinnamon Grand Colombo</h4>
-        <p class="font-serif-body text-[1.18rem] text-[#837769]">
-          77 Galle Road, Colombo 03, Sri Lanka
-        </p>
+      <div
+        class="bg-white/95 p-6 sm:p-10 rounded-3xl border border-[rgba(169,138,74,0.35)] shadow-xs max-w-4xl mx-auto space-y-6">
 
-        <div class="pt-3">
-          <a href="https://maps.google.com/?q=Cinnamon+Grand+Colombo" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-3 px-9 py-3.5 rounded-full bg-[#5A4D41] text-white font-caps text-[0.74rem] uppercase tracking-[0.22em] font-semibold hover:bg-[#7A6B5D] transition-all shadow-xs">
+        <!-- Header Text -->
+        <div class="space-y-1.5">
+          <span class="font-caps text-[0.7rem] uppercase tracking-[0.28em] text-[#A98A4A] block font-semibold">The
+            Venue</span>
+          <h4 class="font-cinzel text-3xl sm:text-4xl text-[#5A4D41] font-bold">King's Court</h4>
+          <p class="font-caps text-[0.8rem] uppercase tracking-[0.24em] text-[#837769]">Cinnamon Lakeside Colombo</p>
+        </div>
+
+        <!-- Venue Photograph with Editorial Frame -->
+        <div class="relative w-full max-w-lg mx-auto aspect-[3/4] rounded-2xl overflow-hidden border border-[rgba(169,138,74,0.35)] shadow-md group">
+          <img src="/images/venue_cinnamon_exterior.jpg" alt="Cinnamon Lakeside Colombo - King's Court" class="w-full h-full object-cover transition-transform duration-1000 ease-out group-hover:scale-105" loading="lazy">
+          <div aria-hidden="true" class="pointer-events-none absolute inset-2.5 rounded-xl border border-white/35"></div>
+          <div class="absolute inset-0 bg-gradient-to-t from-black/60 via-black/15 to-transparent pointer-events-none"></div>
+          <div class="absolute bottom-3 left-4 sm:bottom-4 sm:left-5 text-left text-white drop-shadow-md">
+            <span class="font-caps text-[0.66rem] uppercase tracking-[0.26em] text-[#EFE7DA] block">Cinnamon Lakeside
+              Colombo</span>
+            <span class="font-cinzel text-lg sm:text-xl font-bold">King's Court</span>
+          </div>
+        </div>
+
+        <!-- Venue Details & Address -->
+        <div class="space-y-2 pt-1">
+          <!-- Gold Diamond Divider -->
+          <div class="flex items-center justify-center gap-3 my-2" aria-hidden="true">
+            <span class="h-px w-16 bg-gradient-to-r from-transparent to-[#A98A4A]"></span>
+            <span class="h-1.5 w-1.5 rotate-45 border border-[#A98A4A]"></span>
+            <span class="h-px w-16 bg-gradient-to-l from-transparent to-[#A98A4A]"></span>
+          </div>
+          <p class="font-serif-body text-[1.18rem] text-[#463E36]">
+            115 Sir Chittampalam A Gardiner Mawatha, Colombo 02, Sri Lanka
+          </p>
+          <p class="font-serif-body text-[1.05rem] text-[#837769] italic max-w-lg mx-auto">
+            A grand ballroom with crystal chandeliers and warm gold accents overlooking the Beira Lake.
+          </p>
+        </div>
+
+        <div class="pt-2">
+          <a href="https://maps.google.com/?q=King's+Court+Cinnamon+Lakeside+Colombo" target="_blank"
+            rel="noopener noreferrer"
+            class="inline-flex items-center gap-3 px-9 py-3.5 rounded-full bg-[#5A4D41] text-white font-caps text-[0.74rem] uppercase tracking-[0.22em] font-semibold hover:bg-[#7A6B5D] transition-all shadow-xs">
             <i data-lucide="navigation" class="w-4 h-4 text-[#C5A267]"></i>
             <span>Open in Google Maps</span>
           </a>
@@ -438,51 +524,77 @@
     <!-- ============================================================== -->
     <section id="gallery" class="py-20 reveal">
       <div class="text-center mb-14">
-        <span class="font-caps text-[0.7rem] uppercase tracking-[0.3em] text-[#A98A4A] block mb-1">Captured Moments</span>
-        <h3 class="font-cinzel text-3xl sm:text-4xl lg:text-5xl text-[#5A4D41] uppercase tracking-[0.06em]">Photo Gallery</h3>
+        <span class="font-caps text-[0.7rem] uppercase tracking-[0.3em] text-[#A98A4A] block mb-1">Captured
+          Moments</span>
+        <h3 class="font-cinzel text-3xl sm:text-4xl lg:text-5xl text-[#5A4D41] uppercase tracking-[0.06em]">Photo
+          Gallery</h3>
       </div>
 
       <!-- 6-Photo Responsive Grid (3-column on laptop, 2-column on mobile) -->
       <div class="grid grid-cols-2 md:grid-cols-3 gap-5 sm:gap-6 max-w-6xl mx-auto">
-        
-        <div class="gallery-item group relative aspect-[4/5] rounded-2xl overflow-hidden cursor-pointer border border-[#A98A4A]/25 shadow-xs" data-caption="Dilsha & Chathuka — Moments on the Veranda">
-          <img src="/ivory-seal/sample/gallery-1-veranda.webp" alt="Veranda" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
-          <div class="absolute inset-0 bg-black/25 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center text-white">
+
+        <div
+          class="gallery-item group relative aspect-[4/5] rounded-2xl overflow-hidden cursor-pointer border border-[#A98A4A]/25 shadow-xs"
+          data-caption="Dilsha & Chathuka — Moments on the Veranda">
+          <img src="/ivory-seal/sample/gallery-1-veranda.webp" alt="Veranda"
+            class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+          <div
+            class="absolute inset-0 bg-black/25 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center text-white">
             <i data-lucide="maximize-2" class="w-6 h-6"></i>
           </div>
         </div>
 
-        <div class="gallery-item group relative aspect-[4/5] rounded-2xl overflow-hidden cursor-pointer border border-[#A98A4A]/25 shadow-xs" data-caption="Wedding Rings Detail">
-          <img src="/ivory-seal/sample/gallery-2-rings.webp" alt="Rings" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
-          <div class="absolute inset-0 bg-black/25 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center text-white">
+        <div
+          class="gallery-item group relative aspect-[4/5] rounded-2xl overflow-hidden cursor-pointer border border-[#A98A4A]/25 shadow-xs"
+          data-caption="Wedding Rings Detail">
+          <img src="/ivory-seal/sample/gallery-2-rings.webp" alt="Rings"
+            class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+          <div
+            class="absolute inset-0 bg-black/25 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center text-white">
             <i data-lucide="maximize-2" class="w-6 h-6"></i>
           </div>
         </div>
 
-        <div class="gallery-item group relative aspect-[4/5] rounded-2xl overflow-hidden cursor-pointer border border-[#A98A4A]/25 shadow-xs" data-caption="Pre-Wedding Romance on the Steps">
-          <img src="/ivory-seal/sample/gallery-3-steps.webp" alt="Steps" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
-          <div class="absolute inset-0 bg-black/25 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center text-white">
+        <div
+          class="gallery-item group relative aspect-[4/5] rounded-2xl overflow-hidden cursor-pointer border border-[#A98A4A]/25 shadow-xs"
+          data-caption="Pre-Wedding Romance on the Steps">
+          <img src="/ivory-seal/sample/gallery-3-steps.webp" alt="Steps"
+            class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+          <div
+            class="absolute inset-0 bg-black/25 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center text-white">
             <i data-lucide="maximize-2" class="w-6 h-6"></i>
           </div>
         </div>
 
-        <div class="gallery-item group relative aspect-[4/5] rounded-2xl overflow-hidden cursor-pointer border border-[#A98A4A]/25 shadow-xs" data-caption="Sunset Strolls along the Coast">
-          <img src="/ivory-seal/sample/gallery-4-beach.webp" alt="Beach" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
-          <div class="absolute inset-0 bg-black/25 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center text-white">
+        <div
+          class="gallery-item group relative aspect-[4/5] rounded-2xl overflow-hidden cursor-pointer border border-[#A98A4A]/25 shadow-xs"
+          data-caption="Sunset Strolls along the Coast">
+          <img src="/ivory-seal/sample/gallery-4-beach.webp" alt="Beach"
+            class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+          <div
+            class="absolute inset-0 bg-black/25 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center text-white">
             <i data-lucide="maximize-2" class="w-6 h-6"></i>
           </div>
         </div>
 
-        <div class="gallery-item group relative aspect-[4/5] rounded-2xl overflow-hidden cursor-pointer border border-[#A98A4A]/25 shadow-xs" data-caption="Handwritten Love Notes">
-          <img src="/ivory-seal/sample/gallery-5-letter.webp" alt="Letter" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
-          <div class="absolute inset-0 bg-black/25 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center text-white">
+        <div
+          class="gallery-item group relative aspect-[4/5] rounded-2xl overflow-hidden cursor-pointer border border-[#A98A4A]/25 shadow-xs"
+          data-caption="Handwritten Love Notes">
+          <img src="/ivory-seal/sample/gallery-5-letter.webp" alt="Letter"
+            class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+          <div
+            class="absolute inset-0 bg-black/25 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center text-white">
             <i data-lucide="maximize-2" class="w-6 h-6"></i>
           </div>
         </div>
 
-        <div class="gallery-item group relative aspect-[4/5] rounded-2xl overflow-hidden cursor-pointer border border-[#A98A4A]/25 shadow-xs" data-caption="The Grand Altar Arches">
-          <img src="/ivory-seal/sample/gallery-6-arches.webp" alt="Arches" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
-          <div class="absolute inset-0 bg-black/25 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center text-white">
+        <div
+          class="gallery-item group relative aspect-[4/5] rounded-2xl overflow-hidden cursor-pointer border border-[#A98A4A]/25 shadow-xs"
+          data-caption="The Grand Altar Arches">
+          <img src="/ivory-seal/sample/gallery-6-arches.webp" alt="Arches"
+            class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+          <div
+            class="absolute inset-0 bg-black/25 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center text-white">
             <i data-lucide="maximize-2" class="w-6 h-6"></i>
           </div>
         </div>
@@ -495,7 +607,7 @@
     <!-- ============================================================== -->
     <section id="rsvp" class="py-20 max-w-3xl mx-auto reveal">
       <div class="bg-white/95 p-8 sm:p-14 rounded-[36px] border border-[rgba(169,138,74,0.35)] shadow-sm text-center">
-        
+
         <span class="font-caps text-[0.7rem] uppercase tracking-[0.28em] text-[#A98A4A] block mb-1">
           Kindly Reply
         </span>
@@ -513,26 +625,30 @@
           </div>
           <h4 class="font-cinzel text-2xl text-[#5A4D41] font-bold">Your Response is Saved</h4>
           <div id="saved-guest-details"></div>
-          <button id="edit-rsvp-btn" class="font-caps text-[0.7rem] text-[#A98A4A] uppercase tracking-wider underline cursor-pointer">
+          <button id="edit-rsvp-btn"
+            class="font-caps text-[0.7rem] text-[#A98A4A] uppercase tracking-wider underline cursor-pointer">
             Edit Response
           </button>
         </div>
 
         <!-- RSVP Form -->
         <form id="rsvp-form" class="space-y-6 text-left">
-          
+
           <input type="hidden" id="rsvp-attendance" value="yes">
 
           <!-- Attendance Choice Pill Toggles -->
           <div>
-            <label class="block font-caps text-[0.68rem] uppercase tracking-[0.2em] text-[#837769] font-bold mb-3 text-center">
+            <label
+              class="block font-caps text-[0.68rem] uppercase tracking-[0.2em] text-[#837769] font-bold mb-3 text-center">
               Your Attendance
             </label>
             <div class="grid grid-cols-2 gap-4 max-w-md mx-auto">
-              <button id="btn-rsvp-accept" type="button" class="py-4 px-4 rounded-full text-xs font-caps tracking-wider uppercase font-semibold border border-[#5A4D41] bg-[#5A4D41] text-white transition-all cursor-pointer text-center">
+              <button id="btn-rsvp-accept" type="button"
+                class="py-4 px-4 rounded-full text-xs font-caps tracking-wider uppercase font-semibold border border-[#5A4D41] bg-[#5A4D41] text-white transition-all cursor-pointer text-center">
                 Joyfully accepts
               </button>
-              <button id="btn-rsvp-decline" type="button" class="py-4 px-4 rounded-full text-xs font-caps tracking-wider uppercase font-semibold border border-[rgba(169,138,74,0.35)] bg-white text-[#5A4D41] transition-all cursor-pointer text-center">
+              <button id="btn-rsvp-decline" type="button"
+                class="py-4 px-4 rounded-full text-xs font-caps tracking-wider uppercase font-semibold border border-[rgba(169,138,74,0.35)] bg-white text-[#5A4D41] transition-all cursor-pointer text-center">
                 Regretfully declines
               </button>
             </div>
@@ -540,15 +656,21 @@
 
           <!-- Headcount Stepper (Shown when attending) -->
           <div id="guest-count-row" class="pt-2">
-            <label class="block font-caps text-[0.68rem] uppercase tracking-[0.2em] text-[#837769] font-bold mb-2.5 text-center">
+            <label
+              class="block font-caps text-[0.68rem] uppercase tracking-[0.2em] text-[#837769] font-bold mb-2.5 text-center">
               Number of Guests
             </label>
             <div class="flex items-center justify-center gap-6">
-              <button id="guest-minus" type="button" class="w-12 h-12 rounded-full border border-[rgba(169,138,74,0.4)] flex items-center justify-center text-[#5A4D41] hover:bg-[#FAF8F5] transition-colors cursor-pointer" aria-label="Decrease guests">
+              <button id="guest-minus" type="button"
+                class="w-12 h-12 rounded-full border border-[rgba(169,138,74,0.4)] flex items-center justify-center text-[#5A4D41] hover:bg-[#FAF8F5] transition-colors cursor-pointer"
+                aria-label="Decrease guests">
                 <i data-lucide="minus" class="w-4 h-4"></i>
               </button>
-              <span id="guest-count-display" class="font-cinzel text-3xl font-bold text-[#5A4D41] w-10 text-center">1</span>
-              <button id="guest-plus" type="button" class="w-12 h-12 rounded-full border border-[rgba(169,138,74,0.4)] flex items-center justify-center text-[#5A4D41] hover:bg-[#FAF8F5] transition-colors cursor-pointer" aria-label="Increase guests">
+              <span id="guest-count-display"
+                class="font-cinzel text-3xl font-bold text-[#5A4D41] w-10 text-center">1</span>
+              <button id="guest-plus" type="button"
+                class="w-12 h-12 rounded-full border border-[rgba(169,138,74,0.4)] flex items-center justify-center text-[#5A4D41] hover:bg-[#FAF8F5] transition-colors cursor-pointer"
+                aria-label="Increase guests">
                 <i data-lucide="plus" class="w-4 h-4"></i>
               </button>
             </div>
@@ -560,7 +682,8 @@
             <label class="block font-caps text-[0.68rem] uppercase tracking-[0.2em] text-[#837769] font-bold mb-1.5">
               Your Full Name *
             </label>
-            <input id="rsvp-name" type="text" required placeholder="e.g. Kasun Fernando" class="w-full bg-[#FAF8F5] border border-[rgba(169,138,74,0.3)] rounded-xl px-4 py-3.5 font-serif-body text-lg text-[#463E36] focus:outline-none focus:border-[#5A4D41]">
+            <input id="rsvp-name" type="text" required placeholder="e.g. Kasun Fernando"
+              class="w-full bg-[#FAF8F5] border border-[rgba(169,138,74,0.3)] rounded-xl px-4 py-3.5 font-serif-body text-lg text-[#463E36] focus:outline-none focus:border-[#5A4D41]">
           </div>
 
           <!-- Contact Details -->
@@ -569,13 +692,15 @@
               <label class="block font-caps text-[0.68rem] uppercase tracking-[0.2em] text-[#837769] font-bold mb-1.5">
                 Phone Number
               </label>
-              <input id="rsvp-phone" type="tel" placeholder="077 123 4567" class="w-full bg-[#FAF8F5] border border-[rgba(169,138,74,0.3)] rounded-xl px-4 py-3 font-serif-body text-base text-[#463E36] focus:outline-none focus:border-[#5A4D41]">
+              <input id="rsvp-phone" type="tel" placeholder="077 123 4567"
+                class="w-full bg-[#FAF8F5] border border-[rgba(169,138,74,0.3)] rounded-xl px-4 py-3 font-serif-body text-base text-[#463E36] focus:outline-none focus:border-[#5A4D41]">
             </div>
             <div>
               <label class="block font-caps text-[0.68rem] uppercase tracking-[0.2em] text-[#837769] font-bold mb-1.5">
                 Email Address
               </label>
-              <input id="rsvp-email" type="email" placeholder="kasun@example.com" class="w-full bg-[#FAF8F5] border border-[rgba(169,138,74,0.3)] rounded-xl px-4 py-3 font-serif-body text-base text-[#463E36] focus:outline-none focus:border-[#5A4D41]">
+              <input id="rsvp-email" type="email" placeholder="kasun@example.com"
+                class="w-full bg-[#FAF8F5] border border-[rgba(169,138,74,0.3)] rounded-xl px-4 py-3 font-serif-body text-base text-[#463E36] focus:outline-none focus:border-[#5A4D41]">
             </div>
           </div>
 
@@ -584,7 +709,8 @@
             <label class="block font-caps text-[0.68rem] uppercase tracking-[0.2em] text-[#837769] font-bold mb-1.5">
               Dietary Preference
             </label>
-            <select id="rsvp-dietary" class="w-full bg-[#FAF8F5] border border-[rgba(169,138,74,0.3)] rounded-xl px-4 py-3 font-serif-body text-base text-[#463E36] focus:outline-none focus:border-[#5A4D41]">
+            <select id="rsvp-dietary"
+              class="w-full bg-[#FAF8F5] border border-[rgba(169,138,74,0.3)] rounded-xl px-4 py-3 font-serif-body text-base text-[#463E36] focus:outline-none focus:border-[#5A4D41]">
               <option value="Standard / Non-Vegetarian" selected>Standard / Non-Vegetarian</option>
               <option value="Vegetarian">Vegetarian</option>
               <option value="Vegan">Vegan</option>
@@ -597,12 +723,14 @@
             <label class="block font-caps text-[0.68rem] uppercase tracking-[0.2em] text-[#837769] font-bold mb-1.5">
               Warm Wishes for Dilsha &amp; Chathuka
             </label>
-            <textarea id="rsvp-message" rows="3" placeholder="Leave a heartfelt note for the couple..." class="w-full bg-[#FAF8F5] border border-[rgba(169,138,74,0.3)] rounded-xl px-4 py-3 font-serif-body text-base text-[#463E36] focus:outline-none focus:border-[#5A4D41]"></textarea>
+            <textarea id="rsvp-message" rows="3" placeholder="Leave a heartfelt note for the couple..."
+              class="w-full bg-[#FAF8F5] border border-[rgba(169,138,74,0.3)] rounded-xl px-4 py-3 font-serif-body text-base text-[#463E36] focus:outline-none focus:border-[#5A4D41]"></textarea>
           </div>
 
           <!-- Action Button -->
           <div class="pt-4">
-            <button type="submit" class="w-full py-4 rounded-full bg-gradient-to-r from-[#7A6B5D] to-[#5A4D41] text-[#FFFCF6] font-caps text-[0.78rem] uppercase tracking-[0.26em] font-semibold hover:opacity-95 transition-all shadow-[0_12px_28px_-10px_rgba(59,49,41,0.6)] cursor-pointer">
+            <button type="submit"
+              class="w-full py-4 rounded-full bg-gradient-to-r from-[#7A6B5D] to-[#5A4D41] text-[#FFFCF6] font-caps text-[0.78rem] uppercase tracking-[0.26em] font-semibold hover:opacity-95 transition-all shadow-[0_12px_28px_-10px_rgba(59,49,41,0.6)] cursor-pointer">
               Send my reply
             </button>
           </div>
@@ -616,9 +744,10 @@
     <!-- FOOTER WITH EMBOSSED FLORAL DESIGN                             -->
     <!-- ============================================================== -->
     <footer class="pt-16 pb-28 text-center relative overflow-hidden max-w-4xl mx-auto reveal">
-      
+
       <!-- Authentic Ivory Seal Floral Bottom Graphic -->
-      <img src="/ivory-seal/footer-floral.webp" alt="" aria-hidden="true" draggable="false" class="pointer-events-none absolute bottom-0 left-1/2 -translate-x-1/2 w-[min(125%,680px)] opacity-65">
+      <img src="/ivory-seal/footer-floral.webp" alt="" aria-hidden="true" draggable="false"
+        class="pointer-events-none absolute bottom-0 left-1/2 -translate-x-1/2 w-[min(125%,680px)] opacity-65">
 
       <div class="relative z-10 max-w-2xl mx-auto space-y-2.5">
         <div class="flex items-center justify-center gap-3 mb-2" aria-hidden="true">
@@ -629,7 +758,7 @@
 
         <span class="font-cinzel text-2xl sm:text-3xl text-[#5A4D41] block">Dilsha &amp; Chathuka</span>
         <p class="font-caps text-[0.7rem] uppercase tracking-[0.26em] text-[#837769]">
-          14 November 2026 • Colombo, Sri Lanka
+          28 January 2027 • Colombo, Sri Lanka
         </p>
         <p class="font-serif-body italic text-base text-[#837769] pt-1">
           With love and gratitude to our families and friends.
@@ -641,26 +770,32 @@
 
   <!-- LIGHTBOX GALLERY MODAL -->
   <div id="gallery-modal" class="hidden fixed inset-0 z-50 bg-black/90 flex items-center justify-center p-4">
-    <button id="close-gallery-modal" class="absolute top-6 right-6 text-white/80 hover:text-white p-2 cursor-pointer" aria-label="Close image">
+    <button id="close-gallery-modal" class="absolute top-6 right-6 text-white/80 hover:text-white p-2 cursor-pointer"
+      aria-label="Close image">
       <i data-lucide="x" class="w-8 h-8"></i>
     </button>
     <div class="max-w-3xl w-full text-center">
-      <img id="gallery-modal-img" src="" alt="Preview" class="max-w-full max-h-[80vh] object-contain rounded-xl mx-auto shadow-2xl">
+      <img id="gallery-modal-img" src="" alt="Preview"
+        class="max-w-full max-h-[80vh] object-contain rounded-xl mx-auto shadow-2xl">
       <p id="gallery-modal-caption" class="text-white/90 font-serif-body text-xl mt-3"></p>
     </div>
   </div>
 
   <!-- RSVP SUCCESS CONFIRMATION MODAL -->
-  <div id="rsvp-modal" class="hidden fixed inset-0 z-50 bg-black/60 backdrop-blur-xs flex items-center justify-center p-4">
-    <div class="bg-[#FAF8F5] rounded-[28px] p-8 sm:p-10 max-w-md w-full text-center shadow-2xl border border-[rgba(169,138,74,0.4)] space-y-4">
+  <div id="rsvp-modal"
+    class="hidden fixed inset-0 z-50 bg-black/60 backdrop-blur-xs flex items-center justify-center p-4">
+    <div
+      class="bg-[#FAF8F5] rounded-[28px] p-8 sm:p-10 max-w-md w-full text-center shadow-2xl border border-[rgba(169,138,74,0.4)] space-y-4">
       <div class="w-14 h-14 rounded-full bg-[#5A4D41]/10 text-[#5A4D41] flex items-center justify-center mx-auto">
         <i data-lucide="sparkles" class="w-7 h-7 text-[#A98A4A]"></i>
       </div>
-      <h3 class="font-cinzel text-2xl sm:text-3xl text-[#5A4D41] font-bold">Thank You, <span id="modal-guest-name"></span>!</h3>
+      <h3 class="font-cinzel text-2xl sm:text-3xl text-[#5A4D41] font-bold">Thank You, <span
+          id="modal-guest-name"></span>!</h3>
       <p class="font-serif-body italic text-[#463E36] text-[1.12rem] leading-relaxed">
         Your reply has been saved and shared with the couple. We are so excited to celebrate with you!
       </p>
-      <button id="close-rsvp-modal" class="px-8 py-3 rounded-full bg-[#5A4D41] text-white font-caps text-[0.72rem] uppercase tracking-widest hover:bg-[#7A6B5D] transition-all cursor-pointer">
+      <button id="close-rsvp-modal"
+        class="px-8 py-3 rounded-full bg-[#5A4D41] text-white font-caps text-[0.72rem] uppercase tracking-widest hover:bg-[#7A6B5D] transition-all cursor-pointer">
         Close
       </button>
     </div>
@@ -668,4 +803,5 @@
 
   <script type="module" src="./src/main.js"></script>
 </body>
+
 </html>

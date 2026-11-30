@@ -70,9 +70,9 @@ export function initRSVPForm() {
   // Configure Google Calendar Link
   calendarBtns.forEach(btn => {
     const title = encodeURIComponent("Dilsha & Chathuka's Wedding");
-    const details = encodeURIComponent("Poruwa Ceremony & Reception. Cinnamon Grand Colombo");
-    const location = encodeURIComponent("Cinnamon Grand, Colombo, Sri Lanka");
-    const dates = "20261114T050000Z/20261114T120000Z";
+    const details = encodeURIComponent("Poruwa Ceremony & Reception. King's Court - Cinnamon Lakeside Colombo");
+    const location = encodeURIComponent("King's Court, Cinnamon Lakeside Colombo, Sri Lanka");
+    const dates = "20270128T050000Z/20270128T120000Z";
     btn.href = `https://www.google.com/calendar/render?action=TEMPLATE&text=${title}&dates=${dates}&details=${details}&location=${location}&sf=true&output=xml`;
   });
 

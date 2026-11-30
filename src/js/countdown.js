@@ -1,5 +1,5 @@
 // Countdown Timer for Dilsha & Chathuka Wedding
-// Target: Saturday, November 14, 2026, 10:30 AM (Asia/Colombo)
+// Target: Thursday, January 28, 2027, 10:30 AM (Asia/Colombo)
 
 export function initCountdownTimer() {
   const daysEl = document.getElementById('cd-days');
@@ -9,7 +9,7 @@ export function initCountdownTimer() {
 
   if (!daysEl || !hoursEl || !minutesEl || !secondsEl) return;
 
-  const weddingDate = new Date('2026-11-14T10:30:00+05:30').getTime();
+  const weddingDate = new Date('2027-01-28T10:30:00+05:30').getTime();
 
   function updateTimer() {
     const now = new Date().getTime();
