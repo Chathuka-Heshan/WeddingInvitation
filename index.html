@@ -653,67 +653,24 @@
             </div>
           </div>
 
-          <!-- Headcount Stepper (Shown when attending) -->
-          <div id="guest-count-row" class="pt-2">
-            <label
-              class="block font-caps text-[0.68rem] uppercase tracking-[0.2em] text-[#837769] font-bold mb-2.5 text-center">
-              Number of Guests
-            </label>
-            <div class="flex items-center justify-center gap-6">
-              <button id="guest-minus" type="button"
-                class="w-12 h-12 rounded-full border border-[rgba(169,138,74,0.4)] flex items-center justify-center text-[#5A4D41] hover:bg-[#FAF8F5] transition-colors cursor-pointer"
-                aria-label="Decrease guests">
-                <i data-lucide="minus" class="w-4 h-4"></i>
-              </button>
-              <span id="guest-count-display"
-                class="font-cinzel text-3xl font-bold text-[#5A4D41] w-10 text-center">1</span>
-              <button id="guest-plus" type="button"
-                class="w-12 h-12 rounded-full border border-[rgba(169,138,74,0.4)] flex items-center justify-center text-[#5A4D41] hover:bg-[#FAF8F5] transition-colors cursor-pointer"
-                aria-label="Increase guests">
-                <i data-lucide="plus" class="w-4 h-4"></i>
-              </button>
-            </div>
-            <input type="hidden" id="rsvp-guests" value="1">
-          </div>
-
           <!-- Full Name -->
           <div>
-            <label class="block font-caps text-[0.68rem] uppercase tracking-[0.2em] text-[#837769] font-bold mb-1.5">
+            <label for="rsvp-name" class="block font-caps text-[0.68rem] uppercase tracking-[0.2em] text-[#837769] font-bold mb-1.5">
               Your Full Name *
             </label>
-            <input id="rsvp-name" type="text" required placeholder="e.g. Kasun Fernando"
+            <input id="rsvp-name" type="text" required placeholder="e.g. Kasun Perera"
               class="w-full bg-[#FAF8F5] border border-[rgba(169,138,74,0.3)] rounded-xl px-4 py-3.5 font-serif-body text-lg text-[#463E36] focus:outline-none focus:border-[#5A4D41]">
           </div>
 
-          <!-- Contact Details -->
-          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
-            <div>
-              <label class="block font-caps text-[0.68rem] uppercase tracking-[0.2em] text-[#837769] font-bold mb-1.5">
-                Phone Number
-              </label>
-              <input id="rsvp-phone" type="tel" placeholder="077 123 4567"
-                class="w-full bg-[#FAF8F5] border border-[rgba(169,138,74,0.3)] rounded-xl px-4 py-3 font-serif-body text-base text-[#463E36] focus:outline-none focus:border-[#5A4D41]">
-            </div>
-            <div>
-              <label class="block font-caps text-[0.68rem] uppercase tracking-[0.2em] text-[#837769] font-bold mb-1.5">
-                Email Address
-              </label>
-              <input id="rsvp-email" type="email" placeholder="kasun@example.com"
-                class="w-full bg-[#FAF8F5] border border-[rgba(169,138,74,0.3)] rounded-xl px-4 py-3 font-serif-body text-base text-[#463E36] focus:outline-none focus:border-[#5A4D41]">
-            </div>
-          </div>
-
-          <!-- Dietary Preference -->
-          <div>
-            <label class="block font-caps text-[0.68rem] uppercase tracking-[0.2em] text-[#837769] font-bold mb-1.5">
-              Dietary Preference
+          <!-- Meal Preference (Shown when attending) -->
+          <div id="guest-count-row">
+            <label for="rsvp-dietary" class="block font-caps text-[0.68rem] uppercase tracking-[0.2em] text-[#837769] font-bold mb-1.5">
+              Meal Preference
             </label>
             <select id="rsvp-dietary"
               class="w-full bg-[#FAF8F5] border border-[rgba(169,138,74,0.3)] rounded-xl px-4 py-3 font-serif-body text-base text-[#463E36] focus:outline-none focus:border-[#5A4D41]">
-              <option value="Standard / Non-Vegetarian" selected>Standard / Non-Vegetarian</option>
+              <option value="Standard / Non-Veg" selected>Standard / Non-Veg</option>
               <option value="Vegetarian">Vegetarian</option>
-              <option value="Vegan">Vegan</option>
-              <option value="Halal">Halal</option>
             </select>
           </div>
 

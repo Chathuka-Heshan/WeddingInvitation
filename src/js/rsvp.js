@@ -38,33 +38,6 @@ export function initRSVPForm(options = {}) {
   const attendanceInput = document.getElementById('rsvp-attendance');
   const guestCountRow = document.getElementById('guest-count-row');
 
-  // Headcount Stepper
-  const guestMinus = document.getElementById('guest-minus');
-  const guestPlus = document.getElementById('guest-plus');
-  const guestDisplay = document.getElementById('guest-count-display');
-  const guestInput = document.getElementById('rsvp-guests');
-  let currentGuests = 1;
-
-  if (guestMinus && guestPlus && guestDisplay && guestInput) {
-    guestMinus.addEventListener('click', (e) => {
-      e.preventDefault();
-      if (currentGuests > 1) {
-        currentGuests--;
-        guestDisplay.textContent = currentGuests;
-        guestInput.value = currentGuests;
-      }
-    });
-
-    guestPlus.addEventListener('click', (e) => {
-      e.preventDefault();
-      if (currentGuests < 6) {
-        currentGuests++;
-        guestDisplay.textContent = currentGuests;
-        guestInput.value = currentGuests;
-      }
-    });
-  }
-
   // Toggle Attendance Pills
   if (btnAccept && btnDecline && attendanceInput) {
     const activeClasses = darkTheme
@@ -125,7 +98,6 @@ export function initRSVPForm(options = {}) {
         : 'space-y-2 text-left bg-white/90 p-5 rounded-2xl border border-[#A98A4A]/30';
       const titleCls = darkTheme ? 'font-cinzel text-xl text-[#FAF3E8] font-semibold' : 'font-cinzel text-xl text-[#5A4D41] font-semibold';
       const badgeCls = darkTheme ? 'text-xs uppercase tracking-widest text-[#E5C77B] font-semibold' : 'text-xs uppercase tracking-widest text-[#A98A4A] font-semibold';
-      const subCls = darkTheme ? 'text-xs text-[#D8CBB8]' : 'text-xs text-[#837769]';
       const noteCls = darkTheme ? 'text-xs text-[#FAF3E8]' : 'text-xs text-[#5A4D41]';
       const quoteCls = darkTheme
         ? 'text-xs text-[#E5C77B] italic border-t border-[#D4AF37]/25 pt-2 font-serif-body'
@@ -135,11 +107,9 @@ export function initRSVPForm(options = {}) {
         <div class="${cardCls}">
           <p class="${titleCls}">${escapeHtml(data.name)}</p>
           <p class="${badgeCls}">
-            ${data.attendance === 'yes' ? '✨ Joyfully Accepts' : '💌 Regretfully Declines'} 
-            ${data.attendance === 'yes' ? `(${escapeHtml(data.guests || '1')} Guest${data.guests > 1 ? 's' : ''})` : ''}
+            ${data.attendance === 'yes' ? '✨ Joyfully Accepts' : '💌 Regretfully Declines'}
           </p>
-          <p class="${subCls}"><strong>Contact:</strong> ${escapeHtml(data.phone || 'N/A')} • ${escapeHtml(data.email || 'N/A')}</p>
-          ${data.dietary ? `<p class="${noteCls}"><strong>Dietary:</strong> ${escapeHtml(data.dietary)}</p>` : ''}
+          ${data.attendance === 'yes' && data.dietary ? `<p class="${noteCls}"><strong>Meal Preference:</strong> ${escapeHtml(data.dietary)}</p>` : ''}
           ${data.message ? `<p class="${quoteCls}">"${escapeHtml(data.message)}"</p>` : ''}
         </div>
       `;
@@ -160,11 +130,8 @@ export function initRSVPForm(options = {}) {
     const originalBtnText = submitBtn ? submitBtn.innerHTML : 'Send my reply';
 
     const name = document.getElementById('rsvp-name')?.value.trim();
-    const phone = document.getElementById('rsvp-phone')?.value.trim();
-    const email = document.getElementById('rsvp-email')?.value.trim();
     const attendance = attendanceInput?.value || 'yes';
-    const guests = attendance === 'yes' ? (guestInput?.value || '1') : '0';
-    const dietary = document.getElementById('rsvp-dietary')?.value || 'Standard';
+    const dietary = attendance === 'yes' ? (document.getElementById('rsvp-dietary')?.value || 'Standard / Non-Veg') : '';
     const message = document.getElementById('rsvp-message')?.value.trim() || '';
 
     if (!name) {
@@ -175,10 +142,7 @@ export function initRSVPForm(options = {}) {
     const submission = {
       event: eventName,
       name,
-      phone,
-      email,
       attendance,
-      guests,
       dietary,
       message,
       submittedAt: new Date().toISOString()

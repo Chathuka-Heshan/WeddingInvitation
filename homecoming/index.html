@@ -416,56 +416,18 @@
               class="w-full px-4 py-3 rounded-xl bg-[#241021]/90 border border-[#D4AF37]/35 focus:border-[#E5C77B] focus:outline-none font-serif-body text-lg text-[#FAF3E8] placeholder:text-[#D8CBB8]/45">
           </div>
 
-          <!-- Phone & Email Grid -->
-          <div class="grid sm:grid-cols-2 gap-4">
-            <div>
-              <label for="rsvp-phone"
-                class="font-caps text-[0.68rem] uppercase tracking-wider text-[#E5C77B] block mb-1.5 font-medium">Mobile / WhatsApp</label>
-              <input id="rsvp-phone" type="tel" placeholder="+94 77 123 4567"
-                class="w-full px-4 py-3 rounded-xl bg-[#241021]/90 border border-[#D4AF37]/35 focus:border-[#E5C77B] focus:outline-none font-serif-body text-lg text-[#FAF3E8] placeholder:text-[#D8CBB8]/45">
-            </div>
-            <div>
-              <label for="rsvp-email"
-                class="font-caps text-[0.68rem] uppercase tracking-wider text-[#E5C77B] block mb-1.5 font-medium">Email Address</label>
-              <input id="rsvp-email" type="email" placeholder="you@example.com"
-                class="w-full px-4 py-3 rounded-xl bg-[#241021]/90 border border-[#D4AF37]/35 focus:border-[#E5C77B] focus:outline-none font-serif-body text-lg text-[#FAF3E8] placeholder:text-[#D8CBB8]/45">
-            </div>
-          </div>
-
-          <!-- Headcount Stepper & Dietary -->
-          <div id="guest-count-row" class="grid sm:grid-cols-2 gap-4">
-            <div>
-              <span class="font-caps text-[0.68rem] uppercase tracking-wider text-[#E5C77B] block mb-1.5 font-medium">Number of Guests</span>
-              <div class="flex items-center justify-between px-4 py-2 rounded-xl bg-[#241021]/90 border border-[#D4AF37]/35">
-                <button type="button" id="guest-minus"
-                  class="w-8 h-8 rounded-full border border-[#D4AF37]/40 text-[#FAF3E8] hover:bg-[#3B1E36] flex items-center justify-center cursor-pointer"
-                  aria-label="Decrease guests">
-                  <i data-lucide="minus" class="w-4 h-4"></i>
-                </button>
-                <span id="guest-count-display" class="font-cinzel text-xl font-bold text-[#FAF3E8]">1</span>
-                <button type="button" id="guest-plus"
-                  class="w-8 h-8 rounded-full border border-[#D4AF37]/40 text-[#FAF3E8] hover:bg-[#3B1E36] flex items-center justify-center cursor-pointer"
-                  aria-label="Increase guests">
-                  <i data-lucide="plus" class="w-4 h-4"></i>
-                </button>
-                <input type="hidden" id="rsvp-guests" value="1">
-              </div>
-            </div>
-
-            <div>
-              <label for="rsvp-dietary"
-                class="font-caps text-[0.68rem] uppercase tracking-wider text-[#E5C77B] block mb-1.5 font-medium">Dietary Preference</label>
-              <div class="relative">
-                <select id="rsvp-dietary"
-                  class="w-full px-4 py-3 rounded-xl bg-[#241021]/90 border border-[#D4AF37]/35 focus:border-[#E5C77B] focus:outline-none font-serif-body text-lg text-[#FAF3E8] appearance-none cursor-pointer">
-                  <option value="Standard">Standard / Non-Veg</option>
-                  <option value="Vegetarian">Vegetarian</option>
-                  <option value="Halal">Halal</option>
-                  <option value="Vegan">Vegan</option>
-                </select>
-                <i data-lucide="chevron-down"
-                  class="w-4 h-4 text-[#E5C77B] absolute right-3 top-1/2 -translate-y-1/2 pointer-events-none"></i>
-              </div>
+          <!-- Meal Preference (Shown when attending) -->
+          <div id="guest-count-row">
+            <label for="rsvp-dietary"
+              class="font-caps text-[0.68rem] uppercase tracking-wider text-[#E5C77B] block mb-1.5 font-medium">Meal Preference</label>
+            <div class="relative">
+              <select id="rsvp-dietary"
+                class="w-full px-4 py-3 rounded-xl bg-[#241021]/90 border border-[#D4AF37]/35 focus:border-[#E5C77B] focus:outline-none font-serif-body text-lg text-[#FAF3E8] appearance-none cursor-pointer">
+                <option value="Standard / Non-Veg" selected>Standard / Non-Veg</option>
+                <option value="Vegetarian">Vegetarian</option>
+              </select>
+              <i data-lucide="chevron-down"
+                class="w-4 h-4 text-[#E5C77B] absolute right-3 top-1/2 -translate-y-1/2 pointer-events-none"></i>
             </div>
           </div>
 
