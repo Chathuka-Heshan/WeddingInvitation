@@ -1,7 +1,7 @@
-// Countdown Timer for Dilsha & Chathuka Wedding
-// Target: Thursday, January 28, 2027, 10:30 AM (Asia/Colombo)
+// Countdown Timer for Wedding & Homecoming Celebrations
+// Defaults to Wedding: Thursday, January 28, 2027, 10:30 AM (Asia/Colombo)
 
-export function initCountdownTimer() {
+export function initCountdownTimer(targetDateIso = '2027-01-28T10:30:00+05:30') {
   const daysEl = document.getElementById('cd-days');
   const hoursEl = document.getElementById('cd-hours');
   const minutesEl = document.getElementById('cd-minutes');
@@ -9,11 +9,11 @@ export function initCountdownTimer() {
 
   if (!daysEl || !hoursEl || !minutesEl || !secondsEl) return;
 
-  const weddingDate = new Date('2027-01-28T10:30:00+05:30').getTime();
+  const targetDate = new Date(targetDateIso).getTime();
 
   function updateTimer() {
     const now = new Date().getTime();
-    const difference = weddingDate - now;
+    const difference = targetDate - now;
 
     if (difference <= 0) {
       daysEl.textContent = '00';

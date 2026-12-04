@@ -32,11 +32,16 @@ function doPost(e) {
 
   try {
     var ss = SpreadsheetApp.getActiveSpreadsheet();
-    var sheet = ss.getActiveSheet();
     
     // Parse incoming JSON data
     var rawData = e.postData ? e.postData.contents : "{}";
     var data = JSON.parse(rawData);
+    var isHomecoming = data.event === "Homecoming";
+
+    // Route Homecoming RSVPs to a dedicated tab; keep Wedding RSVPs on the primary sheet
+    var sheet = isHomecoming
+      ? (ss.getSheetByName("Homecoming RSVPs") || ss.insertSheet("Homecoming RSVPs"))
+      : ss.getSheets()[0];
 
     // Initialize Header row if the sheet is empty
     if (sheet.getLastRow() === 0) {
@@ -56,8 +61,8 @@ function doPost(e) {
       // Style Header row
       var headerRange = sheet.getRange(1, 1, 1, headers.length);
       headerRange.setFontWeight("bold");
-      headerRange.setBackground("#37432B"); // Dark Olive Green theme
-      headerRange.setFontColor("#FFFFFF");
+      headerRange.setBackground(isHomecoming ? "#2E162A" : "#37432B"); // Deep Plum vs Dark Olive Green
+      headerRange.setFontColor(isHomecoming ? "#E5C77B" : "#FFFFFF");
       headerRange.setHorizontalAlignment("center");
       sheet.setFrozenRows(1);
     }
@@ -105,11 +110,13 @@ function doPost(e) {
 }
 
 function sendEmailAlert(email, data, attendanceText, guestCount, sheetUrl) {
-  var subject = (data.attendance === "yes" ? "💍 New RSVP: " : "💌 RSVP Decline: ") + data.name + " (" + attendanceText + ")";
+  var eventLabel = data.event === "Homecoming" ? "Homecoming" : "Wedding";
+  var subject = (data.attendance === "yes" ? "💍 New " + eventLabel + " RSVP: " : "💌 " + eventLabel + " RSVP Decline: ") + data.name + " (" + attendanceText + ")";
   
   var body = 
-    "You have received a new RSVP on your wedding website!\n\n" +
+    "You have received a new " + eventLabel + " RSVP on your website!\n\n" +
     "--------------------------------------------------\n" +
+    "Event: " + eventLabel + "\n" +
     "Guest Name: " + (data.name || "N/A") + "\n" +
     "Status: " + attendanceText + "\n" +
     "Number of Guests: " + guestCount + "\n" +

@@ -76,7 +76,7 @@ export function initEnvelopeCurtain() {
         }
       }, 5500);
     } else {
-      setTimeout(finishOpening, 700);
+      finishOpening();
     }
   }
 

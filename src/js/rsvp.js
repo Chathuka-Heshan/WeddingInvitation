@@ -1,7 +1,18 @@
 import confetti from 'canvas-confetti';
 import { CONFIG } from '../config.js';
 
-export function initRSVPForm() {
+export function initRSVPForm(options = {}) {
+  const {
+    eventName = 'Wedding',
+    storageKey = 'wedding_rsvp_dilsha_chathuka',
+    calendarTitle = "Dilsha & Chathuka's Wedding",
+    calendarDetails = "Poruwa Ceremony & Reception. King's Court - Cinnamon Lakeside Colombo",
+    calendarLocation = "King's Court, Cinnamon Lakeside Colombo, Sri Lanka",
+    calendarDates = "20270128T050000Z/20270128T120000Z",
+    confettiColors = ['#A98A4A', '#C5A267', '#DFD5C2', '#FFFFFF', '#5A4D41'],
+    darkTheme = false
+  } = options;
+
   const form = document.getElementById('rsvp-form');
   const successModal = document.getElementById('rsvp-modal');
   const closeModalBtn = document.getElementById('close-rsvp-modal');
@@ -10,6 +21,16 @@ export function initRSVPForm() {
   const savedGuestDetails = document.getElementById('saved-guest-details');
   const editRsvpBtn = document.getElementById('edit-rsvp-btn');
   const calendarBtns = document.querySelectorAll('.calendar-add-btn');
+
+  // Auto-prefill guest name from URL param if form input is empty
+  const nameInput = document.getElementById('rsvp-name');
+  if (nameInput && !nameInput.value) {
+    const urlParams = new URLSearchParams(window.location.search);
+    const guestParam = urlParams.get('guest') || urlParams.get('name');
+    if (guestParam && guestParam.trim() !== '') {
+      nameInput.value = decodeURIComponent(guestParam.trim());
+    }
+  }
 
   // Attendance Pills state
   const btnAccept = document.getElementById('btn-rsvp-accept');
@@ -46,40 +67,46 @@ export function initRSVPForm() {
 
   // Toggle Attendance Pills
   if (btnAccept && btnDecline && attendanceInput) {
+    const activeClasses = darkTheme
+      ? ['bg-[#D4AF37]', 'text-[#261123]', 'border-[#D4AF37]']
+      : ['bg-[#5A4D41]', 'text-white', 'border-[#5A4D41]'];
+    const inactiveClasses = darkTheme
+      ? ['bg-[#2A1326]', 'text-[#FAF3E8]']
+      : ['bg-white', 'text-[#5A4D41]'];
+
     btnAccept.addEventListener('click', (e) => {
       e.preventDefault();
       attendanceInput.value = 'yes';
-      btnAccept.classList.add('bg-[#5A4D41]', 'text-white', 'border-[#5A4D41]');
-      btnAccept.classList.remove('bg-white', 'text-[#5A4D41]');
-      btnDecline.classList.remove('bg-[#5A4D41]', 'text-white', 'border-[#5A4D41]');
-      btnDecline.classList.add('bg-white', 'text-[#5A4D41]');
+      btnAccept.classList.add(...activeClasses);
+      btnAccept.classList.remove(...inactiveClasses);
+      btnDecline.classList.remove(...activeClasses);
+      btnDecline.classList.add(...inactiveClasses);
       if (guestCountRow) guestCountRow.classList.remove('hidden');
     });
 
     btnDecline.addEventListener('click', (e) => {
       e.preventDefault();
       attendanceInput.value = 'no';
-      btnDecline.classList.add('bg-[#5A4D41]', 'text-white', 'border-[#5A4D41]');
-      btnDecline.classList.remove('bg-white', 'text-[#5A4D41]');
-      btnAccept.classList.remove('bg-[#5A4D41]', 'text-white', 'border-[#5A4D41]');
-      btnAccept.classList.add('bg-white', 'text-[#5A4D41]');
+      btnDecline.classList.add(...activeClasses);
+      btnDecline.classList.remove(...inactiveClasses);
+      btnAccept.classList.remove(...activeClasses);
+      btnAccept.classList.add(...inactiveClasses);
       if (guestCountRow) guestCountRow.classList.add('hidden');
     });
   }
 
   // Configure Google Calendar Link
   calendarBtns.forEach(btn => {
-    const title = encodeURIComponent("Dilsha & Chathuka's Wedding");
-    const details = encodeURIComponent("Poruwa Ceremony & Reception. King's Court - Cinnamon Lakeside Colombo");
-    const location = encodeURIComponent("King's Court, Cinnamon Lakeside Colombo, Sri Lanka");
-    const dates = "20270128T050000Z/20270128T120000Z";
-    btn.href = `https://www.google.com/calendar/render?action=TEMPLATE&text=${title}&dates=${dates}&details=${details}&location=${location}&sf=true&output=xml`;
+    const title = encodeURIComponent(calendarTitle);
+    const details = encodeURIComponent(calendarDetails);
+    const location = encodeURIComponent(calendarLocation);
+    btn.href = `https://www.google.com/calendar/render?action=TEMPLATE&text=${title}&dates=${calendarDates}&details=${details}&location=${location}&sf=true&output=xml`;
   });
 
   if (!form) return;
 
   // Check if RSVP is already saved in localStorage
-  const savedRSVP = localStorage.getItem('wedding_rsvp_dilsha_chathuka');
+  const savedRSVP = localStorage.getItem(storageKey);
   if (savedRSVP) {
     try {
       const data = JSON.parse(savedRSVP);
@@ -93,16 +120,27 @@ export function initRSVPForm() {
     if (form) form.classList.add('hidden');
     if (rsvpSavedCard) rsvpSavedCard.classList.remove('hidden');
     if (savedGuestDetails) {
+      const cardCls = darkTheme
+        ? 'space-y-2 text-left bg-[#281224]/95 p-5 rounded-2xl border border-[#D4AF37]/40'
+        : 'space-y-2 text-left bg-white/90 p-5 rounded-2xl border border-[#A98A4A]/30';
+      const titleCls = darkTheme ? 'font-cinzel text-xl text-[#FAF3E8] font-semibold' : 'font-cinzel text-xl text-[#5A4D41] font-semibold';
+      const badgeCls = darkTheme ? 'text-xs uppercase tracking-widest text-[#E5C77B] font-semibold' : 'text-xs uppercase tracking-widest text-[#A98A4A] font-semibold';
+      const subCls = darkTheme ? 'text-xs text-[#D8CBB8]' : 'text-xs text-[#837769]';
+      const noteCls = darkTheme ? 'text-xs text-[#FAF3E8]' : 'text-xs text-[#5A4D41]';
+      const quoteCls = darkTheme
+        ? 'text-xs text-[#E5C77B] italic border-t border-[#D4AF37]/25 pt-2 font-serif-body'
+        : 'text-xs text-[#5A4D41] italic border-t border-[#A98A4A]/20 pt-2 font-serif-body';
+
       savedGuestDetails.innerHTML = `
-        <div class="space-y-2 text-left bg-white/90 p-5 rounded-2xl border border-[#A98A4A]/30">
-          <p class="font-cinzel text-xl text-[#5A4D41] font-semibold">${escapeHtml(data.name)}</p>
-          <p class="text-xs uppercase tracking-widest text-[#A98A4A] font-semibold">
+        <div class="${cardCls}">
+          <p class="${titleCls}">${escapeHtml(data.name)}</p>
+          <p class="${badgeCls}">
             ${data.attendance === 'yes' ? '✨ Joyfully Accepts' : '💌 Regretfully Declines'} 
             ${data.attendance === 'yes' ? `(${escapeHtml(data.guests || '1')} Guest${data.guests > 1 ? 's' : ''})` : ''}
           </p>
-          <p class="text-xs text-[#837769]"><strong>Contact:</strong> ${escapeHtml(data.phone || 'N/A')} • ${escapeHtml(data.email || 'N/A')}</p>
-          ${data.dietary ? `<p class="text-xs text-[#5A4D41]"><strong>Dietary:</strong> ${escapeHtml(data.dietary)}</p>` : ''}
-          ${data.message ? `<p class="text-xs text-[#5A4D41] italic border-t border-[#A98A4A]/20 pt-2 font-serif-body">"${escapeHtml(data.message)}"</p>` : ''}
+          <p class="${subCls}"><strong>Contact:</strong> ${escapeHtml(data.phone || 'N/A')} • ${escapeHtml(data.email || 'N/A')}</p>
+          ${data.dietary ? `<p class="${noteCls}"><strong>Dietary:</strong> ${escapeHtml(data.dietary)}</p>` : ''}
+          ${data.message ? `<p class="${quoteCls}">"${escapeHtml(data.message)}"</p>` : ''}
         </div>
       `;
     }
@@ -135,6 +173,7 @@ export function initRSVPForm() {
     }
 
     const submission = {
+      event: eventName,
       name,
       phone,
       email,
@@ -176,7 +215,7 @@ export function initRSVPForm() {
     }
 
     // 2. Save locally
-    localStorage.setItem('wedding_rsvp_dilsha_chathuka', JSON.stringify(submission));
+    localStorage.setItem(storageKey, JSON.stringify(submission));
 
     // 3. Reset button
     if (submitBtn) {
@@ -193,7 +232,7 @@ export function initRSVPForm() {
         particleCount: 90,
         spread: 75,
         origin: { y: 0.6 },
-        colors: ['#A98A4A', '#C5A267', '#DFD5C2', '#FFFFFF', '#5A4D41']
+        colors: confettiColors
       });
     }
 
