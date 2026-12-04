@@ -7,6 +7,7 @@
   <title>Dilsha & Chathuka — Wedding Invitation</title>
   <meta name="description"
     content="Off-white and champagne-gold wedding invitation for Dilsha & Chathuka on Thursday, 28 January 2027 at King's Court - Cinnamon Lakeside Colombo.">
+  <link rel="icon" type="image/png" href="/images/dc-logo.png">
 
   <!-- Google Fonts: Cinzel Decorative, Cormorant Garamond, Montserrat, Mea Culpa, Alex Brush -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -134,11 +135,12 @@
   <!-- 2. STICKY TOP NAVIGATION BAR (FULL-WIDTH ON LAPTOP & MOBILE)   -->
   <!-- ============================================================== -->
   <header class="sticky top-0 z-30 w-full bg-[#FAF8F5]/85 backdrop-blur-md border-b border-[rgba(169,138,74,0.28)]">
-    <div class="max-w-7xl mx-auto px-6 sm:px-10 lg:px-16 py-3.5 flex items-center justify-between">
+    <div class="max-w-7xl mx-auto px-6 sm:px-10 lg:px-16 py-2.5 flex items-center justify-between">
 
       <!-- Monogram Logo -->
-      <a href="#hero" class="font-cinzel text-xl sm:text-2xl text-[#5A4D41] tracking-widest font-bold">
-        D<span class="font-script text-[#A98A4A] text-2xl sm:text-3xl font-normal mx-0.5">&amp;</span>C
+      <a href="#hero" class="group flex items-center" aria-label="Dilsha &amp; Chathuka — Back to top">
+        <img src="/images/dc-logo.png" alt="D &amp; C Monogram"
+          class="h-11 w-11 sm:h-12 sm:w-12 object-contain transition-transform duration-300 group-hover:scale-105">
       </a>
 
       <!-- Desktop Navigation Menu -->
@@ -182,45 +184,37 @@
             Dear Mr &amp; Mrs Silva
           </p>
 
-          <span class="font-caps text-[0.72rem] font-medium uppercase tracking-[0.34em] text-[#A98A4A] block">
-            Together with their families
-          </span>
-
-          <!-- Couple Names & Parents -->
-          <div class="space-y-4 w-full">
-
-            <!-- Bride -->
-            <div>
-              <h2
-                class="font-cinzel text-4xl sm:text-5xl lg:text-6xl text-[#5A4D41] uppercase tracking-[0.04em] leading-tight">
-                Dilsha
-              </h2>
-              <div class="mt-1 flex flex-col sm:flex-row sm:items-baseline sm:gap-2 justify-center lg:justify-start">
-                <span class="font-caps text-[0.66rem] uppercase tracking-[0.28em] text-[#A98A4A]">Daughter of</span>
-                <span class="font-serif-body text-[1.12rem] italic text-[#463E36]">Mr. &amp; Mrs. Fernando</span>
-              </div>
-            </div>
-
-            <span class="font-script text-4xl sm:text-5xl text-[#A08F7D] block my-1">and</span>
-
-            <!-- Groom -->
-            <div>
-              <h2
-                class="font-cinzel text-4xl sm:text-5xl lg:text-6xl text-[#5A4D41] uppercase tracking-[0.04em] leading-tight">
-                Chathuka
-              </h2>
-              <div class="mt-1 flex flex-col sm:flex-row sm:items-baseline sm:gap-2 justify-center lg:justify-start">
-                <span class="font-caps text-[0.66rem] uppercase tracking-[0.28em] text-[#A98A4A]">Son of</span>
-                <span class="font-serif-body text-[1.12rem] italic text-[#463E36]">Mr. &amp; Mrs. Wickramasinghe</span>
-              </div>
-            </div>
-
+          <!-- Parents Names (Formal Hosting Header) -->
+          <div class="space-y-1.5 w-full pt-1">
+            <p
+              class="font-serif-body uppercase tracking-[0.12em] text-[0.95rem] sm:text-[1.06rem] text-[#463E36] font-semibold leading-snug">
+              Mr. P.V.K. Jayashantha &amp; Mrs. Pradeepa De Silva
+            </p>
+            <span
+              class="font-serif-body uppercase tracking-[0.22em] text-[0.78rem] sm:text-[0.84rem] text-[#A98A4A] font-semibold block">
+              Together With
+            </span>
+            <p
+              class="font-serif-body uppercase tracking-[0.12em] text-[0.95rem] sm:text-[1.06rem] text-[#463E36] font-semibold leading-snug">
+              Mr. T.H.A. Samannath &amp; Mrs. Dilani Jayakody
+            </p>
           </div>
 
           <!-- Formal Invitation Line -->
-          <p class="font-serif-body italic text-[1.25rem] leading-relaxed text-[#463E36] pt-3 max-w-xl">
-            joyfully invite you to celebrate their marriage
+          <p class="font-serif-body italic text-[1.22rem] leading-relaxed text-[#837769] max-w-xl">
+            joyfully invite you to celebrate the marriage of
           </p>
+
+          <!-- Couple Names -->
+          <div class="w-full">
+            <h2
+              class="font-cinzel text-4xl sm:text-5xl lg:text-6xl text-[#5A4D41] uppercase tracking-[0.04em] leading-tight">
+              <span class="block">Dilsha</span>
+              <span
+                class="font-script text-[#A98A4A] lowercase text-4xl sm:text-5xl block my-1 leading-none">&amp;</span>
+              <span class="block">Chathuka</span>
+            </h2>
+          </div>
 
           <!-- Gold Diamond Divider -->
           <div class="flex items-center justify-center lg:justify-start gap-3 my-2" aria-hidden="true">
@@ -481,10 +475,15 @@
         </div>
 
         <!-- Venue Photograph with Editorial Frame -->
-        <div class="relative w-full max-w-lg mx-auto aspect-[3/4] rounded-2xl overflow-hidden border border-[rgba(169,138,74,0.35)] shadow-md group">
-          <img src="/images/venue_cinnamon_exterior.jpg" alt="Cinnamon Lakeside Colombo - King's Court" class="w-full h-full object-cover transition-transform duration-1000 ease-out group-hover:scale-105" loading="lazy">
-          <div aria-hidden="true" class="pointer-events-none absolute inset-2.5 rounded-xl border border-white/35"></div>
-          <div class="absolute inset-0 bg-gradient-to-t from-black/60 via-black/15 to-transparent pointer-events-none"></div>
+        <div
+          class="relative w-full max-w-lg mx-auto aspect-[3/4] rounded-2xl overflow-hidden border border-[rgba(169,138,74,0.35)] shadow-md group">
+          <img src="/images/venue_cinnamon_exterior.jpg" alt="Cinnamon Lakeside Colombo - King's Court"
+            class="w-full h-full object-cover transition-transform duration-1000 ease-out group-hover:scale-105"
+            loading="lazy">
+          <div aria-hidden="true" class="pointer-events-none absolute inset-2.5 rounded-xl border border-white/35">
+          </div>
+          <div class="absolute inset-0 bg-gradient-to-t from-black/60 via-black/15 to-transparent pointer-events-none">
+          </div>
           <div class="absolute bottom-3 left-4 sm:bottom-4 sm:left-5 text-left text-white drop-shadow-md">
             <span class="font-caps text-[0.66rem] uppercase tracking-[0.26em] text-[#EFE7DA] block">Cinnamon Lakeside
               Colombo</span>
@@ -750,9 +749,9 @@
         class="pointer-events-none absolute bottom-0 left-1/2 -translate-x-1/2 w-[min(125%,680px)] opacity-65">
 
       <div class="relative z-10 max-w-2xl mx-auto space-y-2.5">
-        <div class="flex items-center justify-center gap-3 mb-2" aria-hidden="true">
+        <div class="flex items-center justify-center gap-4 mb-2" aria-hidden="true">
           <span class="h-px w-16 bg-gradient-to-r from-transparent to-[#A98A4A]"></span>
-          <span class="font-script text-3xl sm:text-4xl text-[#A98A4A]">&amp;</span>
+          <img src="/images/dc-logo.png" alt="" class="h-16 w-16 sm:h-20 sm:w-20 object-contain">
           <span class="h-px w-16 bg-gradient-to-l from-transparent to-[#A98A4A]"></span>
         </div>
 

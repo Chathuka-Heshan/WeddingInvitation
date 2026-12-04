@@ -1,8 +1,8 @@
 // Find Your Seat - Interactive Wedding Seating Chart
 
 const guestDatabase = [
-  { name: "Dilsha Fernando", table: "Table 01 — Royal Bloom (Bridal Table)", seat: "Bride", companions: "Chathuka (Groom), Entourage" },
-  { name: "Chathuka Wickramasinghe", table: "Table 01 — Royal Bloom (Bridal Table)", seat: "Groom", companions: "Dilsha (Bride), Entourage" },
+  { name: "Dilsha", table: "Table 01 — Royal Bloom (Bridal Table)", seat: "Bride", companions: "Chathuka (Groom), Entourage" },
+  { name: "Chathuka", table: "Table 01 — Royal Bloom (Bridal Table)", seat: "Groom", companions: "Dilsha (Bride), Entourage" },
   { name: "Kasun Silva", table: "Table 02 — Golden Jasmine", seat: "Seat 3", companions: "Nadeesha Perera" },
   { name: "Nadeesha Perera", table: "Table 02 — Golden Jasmine", seat: "Seat 4", companions: "Kasun Silva" },
   { name: "Saman Kumara", table: "Table 03 — Ivory Orchids", seat: "Seat 1", companions: "Malkanthi Kumara" },

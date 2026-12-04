@@ -18,7 +18,7 @@ export function initGuestbook() {
       date: "Jan 21, 2027"
     },
     {
-      name: "The Wickramasinghe Family",
+      name: "Uncle Ruwan & Family",
       message: "So thrilled and proud of both of you! Wishing you both a blissful married life ahead.",
       badge: "💖 Pure Love",
       date: "Jan 22, 2027"
