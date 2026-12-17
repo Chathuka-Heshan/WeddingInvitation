@@ -1,7 +1,7 @@
 // Countdown Timer for Wedding & Homecoming Celebrations
-// Defaults to Wedding: Thursday, January 28, 2027, 10:30 AM (Asia/Colombo)
+// Defaults to Wedding: Thursday, January 28, 2027, 5:40 PM (Asia/Colombo)
 
-export function initCountdownTimer(targetDateIso = '2027-01-28T10:30:00+05:30') {
+export function initCountdownTimer(targetDateIso = '2027-01-28T17:40:00+05:30') {
   const daysEl = document.getElementById('cd-days');
   const hoursEl = document.getElementById('cd-hours');
   const minutesEl = document.getElementById('cd-minutes');
