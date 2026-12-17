@@ -35,6 +35,12 @@
   font-family: 'Mea Culpa', 'Alex Brush', cursive;
 }
 
+/* Guest salutation: a calmer script than .font-script, which stays on the
+   heavily flourished Mea Culpa for the decorative ampersand. */
+.font-greeting {
+  font-family: 'Alex Brush', 'Mea Culpa', cursive;
+}
+
 .font-caps {
   font-family: 'Montserrat', sans-serif;
   letter-spacing: 0.22em;
