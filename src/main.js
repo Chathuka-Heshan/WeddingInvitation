@@ -16,7 +16,7 @@ import {
   ChevronDown,
   Minus,
   Plus,
-  Church,
+  Leaf,
   Wine,
   MailOpen
 } from 'lucide';
@@ -46,7 +46,7 @@ document.addEventListener('DOMContentLoaded', () => {
       ChevronDown,
       Minus,
       Plus,
-      Church,
+      Leaf,
       Wine,
       MailOpen
     }

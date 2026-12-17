@@ -6,8 +6,8 @@ export function initRSVPForm(options = {}) {
     eventName = 'Wedding',
     storageKey = 'wedding_rsvp_dilsha_chathuka',
     calendarTitle = "Dilsha & Chathuka's Wedding",
-    calendarDetails = "Poruwa Ceremony (5:40 PM) & Dinner Reception (6:30 PM). King's Court - Cinnamon Lakeside Colombo",
-    calendarLocation = "King's Court, Cinnamon Lakeside Colombo, Sri Lanka",
+    calendarDetails = "Poruwa Ceremony (5:40 PM, Pool Side) & Dinner Reception (6:30 PM, King's Court). Cinnamon Lakeside Colombo",
+    calendarLocation = "Cinnamon Lakeside Colombo, Sri Lanka",
     // 5:40 PM - 11:00 PM Asia/Colombo (UTC+5:30) expressed in UTC
     calendarDates = "20270128T121000Z/20270128T173000Z",
     confettiColors = ['#A98A4A', '#C5A267', '#DFD5C2', '#FFFFFF', '#5A4D41'],
